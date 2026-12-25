@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8e8ef">
+  <title>A Little Surprise For You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sparkles" aria-hidden="true"></div>
+  <main class="shell">
+    <div class="eyebrow">A LITTLE SOMETHING, JUST FOR YOU</div>
+    <section id="locked" class="panel">
+      <div class="lock" aria-hidden="true">🔒</div>
+      <p class="kicker">A surprise is waiting...</p>
+      <h1>Something special<br><em>is on its way.</em></h1>
+      <p class="intro">Ada sesuatu kecil yang sudah disiapkan untuk hari spesialmu. Tapi, semuanya punya waktunya sendiri. 💗</p>
+      <div class="countdown" aria-label="Hitung mundur">
+        <div><strong id="days">---</strong><span>HARI</span></div>
+        <div><strong id="hours">--</strong><span>JAM</span></div>
+        <div><strong id="minutes">--</strong><span>MENIT</span></div>
+        <div><strong id="seconds">--</strong><span>DETIK</span></div>
+      </div>
+      <div class="date-pill">♡ 17 MEI 2027 · 00.00 WIB ♡</div>
+      <p class="small-note" id="status">Halaman ini akan terbuka tepat pada waktunya.</p>
+    </section>
+
+    <section id="unlocked" class="panel hidden">
+      <div class="lock open" aria-hidden="true">💌</div>
+      <p class="kicker">HARI SPESIALMU TELAH TIBA</p>
+      <h1>Happy Birthday,<br><em id="recipient">you!</em></h1>
+      <p class="intro" id="message"></p>
+      <div class="letter">
+        <div class="letter-title">A little note for you</div>
+        <p id="letter"></p>
+        <div class="signature">with warm wishes ♡</div>
+      </div>
+      <p class="small-note">Semoga hari ini membawa banyak alasan untuk tersenyum. ✨</p>
+    </section>
+    <footer>made with a little thought & a lot of heart ♡</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
